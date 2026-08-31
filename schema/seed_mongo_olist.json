@@ -1,0 +1,60 @@
+{
+  "organizations": [
+    {
+      "_id": { "$oid": "66d3a1f81e3a4c001f9a0001" },
+      "legalName": "Olist Servicos de Tecnologia S.A.",
+      "registrationType": "udyam",
+      "registrationNumber": "UDYAM-KA-03-0099887",
+      "identityKey": "c6587c6981cf0506bb803b9b47e2213768fb714d6428c03e30fbb8d6411516e8",
+      "verified": true,
+      "orgType": "msme",
+      "websiteUrl": "https://olist.com",
+      "theme": {
+        "primaryColor": "#ff6b00",
+        "accentColor": "#002b49",
+        "font": "Inter",
+        "logoUrl": "https://olist.com/logo.png"
+      },
+      "status": "active",
+      "plan": "growth",
+      "createdAt": { "$date": "2026-08-31T20:00:00.000Z" }
+    }
+  ],
+  "users": [
+    {
+      "_id": { "$oid": "66d3a1f81e3a4c001f9a0002" },
+      "orgId": { "$oid": "66d3a1f81e3a4c001f9a0001" },
+      "fullName": "Olist Admin",
+      "email": "admin@olist.com",
+      "passwordHash": "$2a$10$wTK/p6M8L9Gz9V0x9mE9EuN8oP7Q6R5S4T3U2V1W0X9Y8Z7A6B5C",
+      "role": "owner",
+      "isActive": true,
+      "createdAt": { "$date": "2026-08-31T20:00:00.000Z" }
+    }
+  ],
+  "trials": [
+    {
+      "_id": { "$oid": "66d3a1f81e3a4c001f9a0003" },
+      "orgId": { "$oid": "66d3a1f81e3a4c001f9a0001" },
+      "identityKey": "c6587c6981cf0506bb803b9b47e2213768fb714d6428c03e30fbb8d6411516e8",
+      "startedAt": { "$date": "2026-08-31T20:00:00.000Z" },
+      "expiresAt": { "$date": "2026-09-30T20:00:00.000Z" },
+      "status": "trialing"
+    }
+  ],
+  "database_connections": [
+    {
+      "_id": { "$oid": "66d3a1f81e3a4c001f9a0004" },
+      "orgId": { "$oid": "66d3a1f81e3a4c001f9a0001" },
+      "dialect": "mysql",
+      "host": "localhost",
+      "port": 3306,
+      "databaseName": "olist",
+      "username": "YOUR_READONLY_USERNAME",
+      "passwordCipher": "YOUR_READONLY_PASSWORD",
+      "readOnlyVerified": true,
+      "sslEnabled": false,
+      "lastTestedAt": { "$date": "2026-08-31T20:00:00.000Z" }
+    }
+  ]
+}

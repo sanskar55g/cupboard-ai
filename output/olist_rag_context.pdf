@@ -1,0 +1,328 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 9763 >>
+stream
+BT /F2 18.0 Tf 0.100 0.150 0.200 rg 1 0 0 1 40.00 786.89 Tm (Olist E-Commerce Database  -  RAG Context) Tj ET
+0.100 0.400 0.800 RG 2.00 w 40.00 778.89 m 555.28 778.89 l S
+0.950 0.970 1.000 rg 0.800 0.870 0.950 RG 1.00 w 40.00 706.89 515.28 56.00 re B
+0.050 0.450 0.850 rg 40.00 706.89 4.00 56.00 re f
+BT /F1 9.5 Tf 0.150 0.200 0.300 rg 1 0 0 1 52.00 748.89 Tm (This document provides the complete schema, relationships, and business logic for the Olist) Tj ET
+BT /F1 9.5 Tf 0.150 0.200 0.300 rg 1 0 0 1 52.00 734.89 Tm (e-commerce database. Use this context to generate accurate, secure SQL queries from natural) Tj ET
+BT /F1 9.5 Tf 0.150 0.200 0.300 rg 1 0 0 1 52.00 720.89 Tm (language.) Tj ET
+BT /F2 13.5 Tf 0.100 0.200 0.350 rg 1 0 0 1 40.00 680.89 Tm (1. Database Schema) Tj ET
+0.850 0.880 0.920 RG 1.00 w 40.00 675.89 m 555.28 675.89 l S
+BT /F2 11.0 Tf 0.150 0.200 0.300 rg 1 0 0 1 40.00 653.89 Tm (users) Tj ET
+BT /F1 9.5 Tf 0.200 0.200 0.200 rg 1 0 0 1 40.00 645.89 Tm (Customer information and location data.) Tj ET
+0.930 0.950 0.980 rg 0.800 0.850 0.900 RG 0.80 w 40.00 610.89 515.28 16.00 re B
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 45.00 614.89 Tm (Column) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 199.58 614.89 Tm (Type) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 312.95 614.89 Tm (Key) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 379.93 614.89 Tm (Description) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 594.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 598.89 Tm (customer_id) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 598.89 Tm (VARCHAR\(50\)) Tj ET
+BT /F2 8.0 Tf 0.800 0.100 0.100 rg 1 0 0 1 312.95 598.89 Tm (PK) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 598.89 Tm (Unique ID per order \(can differ for) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 578.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 582.89 Tm (customer_unique_id) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 582.89 Tm (VARCHAR\(50\)) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 312.95 582.89 Tm () Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 582.89 Tm (Actual person ID \(consistent across) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 562.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 566.89 Tm (customer_zip_code_prefix) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 566.89 Tm (INT) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 312.95 566.89 Tm () Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 566.89 Tm (Postal code prefix) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 546.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 550.89 Tm (customer_city) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 550.89 Tm (VARCHAR\(100\)) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 312.95 550.89 Tm () Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 550.89 Tm (Customer's city) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 530.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 534.89 Tm (customer_state) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 534.89 Tm (VARCHAR\(20\)) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 312.95 534.89 Tm () Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 534.89 Tm (Customer's state \(e.g., SP, RJ\)) Tj ET
+0.965 0.970 0.980 rg 40.00 505.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 508.39 Tm (CREATE TABLE users \() Tj ET
+0.965 0.970 0.980 rg 40.00 493.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 496.89 Tm (    customer_id VARCHAR\(50\) PRIMARY KEY,) Tj ET
+0.965 0.970 0.980 rg 40.00 482.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 485.39 Tm (    customer_unique_id VARCHAR\(50\),) Tj ET
+0.965 0.970 0.980 rg 40.00 470.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 473.89 Tm (    customer_zip_code_prefix INT,) Tj ET
+0.965 0.970 0.980 rg 40.00 459.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 462.39 Tm (    customer_city VARCHAR\(100\),) Tj ET
+0.965 0.970 0.980 rg 40.00 447.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 450.89 Tm (    customer_state VARCHAR\(20\)) Tj ET
+0.965 0.970 0.980 rg 40.00 436.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 439.39 Tm (\);) Tj ET
+BT /F2 11.0 Tf 0.150 0.200 0.300 rg 1 0 0 1 40.00 416.39 Tm (products) Tj ET
+BT /F1 9.5 Tf 0.200 0.200 0.200 rg 1 0 0 1 40.00 408.39 Tm (Product catalog with dimensions and categories.) Tj ET
+0.930 0.950 0.980 rg 0.800 0.850 0.900 RG 0.80 w 40.00 373.39 515.28 16.00 re B
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 45.00 377.39 Tm (Column) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 199.58 377.39 Tm (Type) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 312.95 377.39 Tm (Key) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 379.93 377.39 Tm (Description) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 357.39 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 361.39 Tm (product_id) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 361.39 Tm (VARCHAR\(50\)) Tj ET
+BT /F2 8.0 Tf 0.800 0.100 0.100 rg 1 0 0 1 312.95 361.39 Tm (PK) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 361.39 Tm (Unique product identifier) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 341.39 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 345.39 Tm (product_category_name) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 345.39 Tm (VARCHAR\(100\)) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 312.95 345.39 Tm () Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 345.39 Tm (Product category \(in Portuguese\)) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 325.39 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 329.39 Tm (product_name_lenght) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 329.39 Tm (INT) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 312.95 329.39 Tm () Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 329.39 Tm (Name length \(characters\) - Note: Pr) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 309.39 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 313.39 Tm (product_description_lenght) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 313.39 Tm (INT) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 312.95 313.39 Tm () Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 313.39 Tm (Description length \(characters\)) Tj ET
+BT /F2 13.5 Tf 0.100 0.200 0.350 rg 1 0 0 1 40.00 285.39 Tm (2.  Table Relationships) Tj ET
+0.850 0.880 0.920 RG 1.00 w 40.00 280.39 m 555.28 280.39 l S
+0.965 0.970 0.980 rg 40.00 252.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 255.89 Tm (+-------------+       +-------------+       +-------------+) Tj ET
+0.965 0.970 0.980 rg 40.00 241.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 244.39 Tm (|    users    |       |   orders    |       | order_items |) Tj ET
+0.965 0.970 0.980 rg 40.00 229.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 232.89 Tm (+-------------+       +-------------+       +-------------+) Tj ET
+0.965 0.970 0.980 rg 40.00 218.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 221.39 Tm (| customer_id |<-------| customer_id |       |  order_id   |------+) Tj ET
+0.965 0.970 0.980 rg 40.00 206.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 209.89 Tm (|    \(PK\)     |  1:N  |    \(FK\)     |  1:N  |  \(PK, FK\)   |      |) Tj ET
+0.965 0.970 0.980 rg 40.00 195.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 198.39 Tm (+-------------+       +-------------+       +-------------+      |) Tj ET
+0.965 0.970 0.980 rg 40.00 183.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 186.89 Tm (                                                   |             |) Tj ET
+0.965 0.970 0.980 rg 40.00 172.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 175.39 Tm (                                                   | 1:N         |) Tj ET
+0.965 0.970 0.980 rg 40.00 160.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 163.89 Tm (                                                   ?             |) Tj ET
+0.965 0.970 0.980 rg 40.00 149.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 152.39 Tm (                                            +-------------+      |) Tj ET
+0.965 0.970 0.980 rg 40.00 137.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 140.89 Tm (                                            |  products   |      |) Tj ET
+0.965 0.970 0.980 rg 40.00 126.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 129.39 Tm (                                            +-------------+      |) Tj ET
+0.965 0.970 0.980 rg 40.00 114.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 117.89 Tm (                                            | product_id  |<------+) Tj ET
+0.965 0.970 0.980 rg 40.00 103.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 106.39 Tm (                                            |    \(PK\)     | 1:N) Tj ET
+0.965 0.970 0.980 rg 40.00 91.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 94.89 Tm (                                            +-------------+) Tj ET
+BT /F1 9 Tf 0.4 0.4 0.4 rg 1 0 0 1 515.28 25.0 Tm (Page 1) Tj ET
+0.85 0.85 0.85 RG 0.5 w 40.0 35.0 m 555.28 35.0 l S
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 9153 >>
+stream
+0.930 0.950 0.980 rg 0.800 0.850 0.900 RG 0.80 w 40.00 780.89 515.28 16.00 re B
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 45.00 784.89 Tm (From Table) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 199.58 784.89 Tm (To Table) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 379.93 784.89 Tm (Join Condition) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 764.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 768.89 Tm (users) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 768.89 Tm (orders) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 768.89 Tm (users.customer_id = orders.customer) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 748.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 752.89 Tm (orders) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 752.89 Tm (order_items) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 752.89 Tm (orders.order_id = order_items.order) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 732.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 736.89 Tm (products) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 736.89 Tm (order_items) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 736.89 Tm (products.product_id = order_items.p) Tj ET
+BT /F2 13.5 Tf 0.100 0.200 0.350 rg 1 0 0 1 40.00 708.89 Tm (3.  Business Term Definitions) Tj ET
+0.850 0.880 0.920 RG 1.00 w 40.00 703.89 m 555.28 703.89 l S
+0.930 0.950 0.980 rg 0.800 0.850 0.900 RG 0.80 w 40.00 675.89 515.28 16.00 re B
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 45.00 679.89 Tm (Term) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 199.58 679.89 Tm (Definition) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 379.93 679.89 Tm (SQL Formula) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 659.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 663.89 Tm (**Revenue**) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 663.89 Tm (Total sales including shipping) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 663.89 Tm (SUM\(oi.price + oi.freight_value\)) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 643.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 647.89 Tm (**Net Revenue**) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 647.89 Tm (Sales excluding shipping) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 647.89 Tm (SUM\(oi.price\)) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 627.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 631.89 Tm (**Shipping Cost**) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 631.89 Tm (Total freight charges) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 631.89 Tm (SUM\(oi.freight_value\)) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 611.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 615.89 Tm (**Best Customer**) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 615.89 Tm (Highest total spending) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 615.89 Tm (SUM\(price + freight_value\) GROUP BY) Tj ET
+BT /F2 13.5 Tf 0.100 0.200 0.350 rg 1 0 0 1 40.00 587.89 Tm (4.  Example Queries \(Few-Shot Learning\)) Tj ET
+0.850 0.880 0.920 RG 1.00 w 40.00 582.89 m 555.28 582.89 l S
+BT /F2 10.0 Tf 0.100 0.450 0.800 rg 1 0 0 1 40.00 570.89 Tm (Q: "How many customers did we gain last week?") Tj ET
+0.965 0.970 0.980 rg 40.00 541.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 544.39 Tm (SELECT COUNT\(DISTINCT customer_id\) as new_customers) Tj ET
+0.965 0.970 0.980 rg 40.00 529.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 532.89 Tm (FROM orders) Tj ET
+0.965 0.970 0.980 rg 40.00 518.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 521.39 Tm (WHERE order_purchase_timestamp >= DATE_SUB\(NOW\(\), INTERVAL 7 DAY\);) Tj ET
+BT /F2 10.0 Tf 0.100 0.450 0.800 rg 1 0 0 1 40.00 508.39 Tm (Q: "Who is our best customer by revenue?") Tj ET
+0.965 0.970 0.980 rg 40.00 478.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 481.89 Tm (SELECT u.customer_id, u.customer_city, u.customer_state,) Tj ET
+0.965 0.970 0.980 rg 40.00 467.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 470.39 Tm (       SUM\(oi.price + oi.freight_value\) as total_spent) Tj ET
+0.965 0.970 0.980 rg 40.00 455.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 458.89 Tm (FROM users u) Tj ET
+0.965 0.970 0.980 rg 40.00 444.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 447.39 Tm (JOIN orders o ON u.customer_id = o.customer_id) Tj ET
+0.965 0.970 0.980 rg 40.00 432.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 435.89 Tm (JOIN order_items oi ON o.order_id = oi.order_id) Tj ET
+0.965 0.970 0.980 rg 40.00 421.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 424.39 Tm (GROUP BY u.customer_id, u.customer_city, u.customer_state) Tj ET
+0.965 0.970 0.980 rg 40.00 409.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 412.89 Tm (ORDER BY total_spent DESC) Tj ET
+0.965 0.970 0.980 rg 40.00 398.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 401.39 Tm (LIMIT 1;) Tj ET
+BT /F2 13.5 Tf 0.100 0.200 0.350 rg 1 0 0 1 40.00 374.39 Tm (5.  Security & Generation Rules) Tj ET
+0.850 0.880 0.920 RG 1.00 w 40.00 369.39 m 555.28 369.39 l S
+BT /F2 10.0 Tf 0.100 0.450 0.800 rg 1 0 0 1 44.00 357.39 Tm (?) Tj ET
+BT /F1 9.5 Tf 0.200 0.200 0.200 rg 1 0 0 1 55.00 357.39 Tm (READ-ONLY: Only generate SELECT queries.) Tj ET
+BT /F2 10.0 Tf 0.100 0.450 0.800 rg 1 0 0 1 44.00 340.39 Tm (?) Tj ET
+BT /F1 9.5 Tf 0.200 0.200 0.200 rg 1 0 0 1 55.00 340.39 Tm (NO DESTRUCTIVE OPS: Never generate DROP, DELETE, UPDATE, INSERT, ALTER.) Tj ET
+BT /F2 10.0 Tf 0.100 0.450 0.800 rg 1 0 0 1 44.00 323.39 Tm (?) Tj ET
+BT /F1 9.5 Tf 0.200 0.200 0.200 rg 1 0 0 1 55.00 323.39 Tm (LIMIT RESULTS: Always add LIMIT 1000 unless specified.) Tj ET
+BT /F2 10.0 Tf 0.100 0.450 0.800 rg 1 0 0 1 44.00 306.39 Tm (?) Tj ET
+BT /F1 9.5 Tf 0.200 0.200 0.200 rg 1 0 0 1 55.00 306.39 Tm (DATE SAFETY: Use order_purchase_timestamp for date-based filters.) Tj ET
+BT /F2 11.0 Tf 0.150 0.200 0.300 rg 1 0 0 1 40.00 279.39 Tm (Ambiguity Handling Table) Tj ET
+0.930 0.950 0.980 rg 0.800 0.850 0.900 RG 0.80 w 40.00 255.39 515.28 16.00 re B
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 45.00 259.39 Tm (Ambiguous Term) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 199.58 259.39 Tm (Clarification Question) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 379.93 259.39 Tm (Options) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 239.39 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 243.39 Tm ("Best customer") Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 243.39 Tm ("How should we define 'best'?") Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 243.39 Tm (Revenue, Orders, Retention) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 223.39 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 227.39 Tm ("Recent") Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 227.39 Tm ("What time period?") Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 227.39 Tm (7 days, 30 days, 90 days) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 207.39 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 211.39 Tm ("Popular product") Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 211.39 Tm ("Measure by what?") Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 211.39 Tm (Quantity, Revenue, Order Count) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 191.39 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 195.39 Tm ("Sales") Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 195.39 Tm ("Include shipping?") Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 195.39 Tm (With freight, Without freight) Tj ET
+BT /F2 13.5 Tf 0.100 0.200 0.350 rg 1 0 0 1 40.00 167.39 Tm (6.  Common Query Patterns) Tj ET
+0.850 0.880 0.920 RG 1.00 w 40.00 162.39 m 555.28 162.39 l S
+0.965 0.970 0.980 rg 40.00 134.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 137.89 Tm (-- Last 7 days) Tj ET
+0.965 0.970 0.980 rg 40.00 123.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 126.39 Tm (WHERE order_purchase_timestamp >= DATE_SUB\(NOW\(\), INTERVAL 7 DAY\)) Tj ET
+0.965 0.970 0.980 rg 40.00 111.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 114.89 Tm () Tj ET
+0.965 0.970 0.980 rg 40.00 100.39 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 103.39 Tm (-- Last 30 days) Tj ET
+0.965 0.970 0.980 rg 40.00 88.89 515.28 13.50 re f
+BT /F3 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 48.00 91.89 Tm (WHERE order_purchase_timestamp >= DATE_SUB\(NOW\(\), INTERVAL 30 DAY\)) Tj ET
+BT /F1 9 Tf 0.4 0.4 0.4 rg 1 0 0 1 515.28 25.0 Tm (Page 2) Tj ET
+0.85 0.85 0.85 RG 0.5 w 40.0 35.0 m 555.28 35.0 l S
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+11 0 obj
+<< /Length 3224 >>
+stream
+BT /F2 13.5 Tf 0.100 0.200 0.350 rg 1 0 0 1 40.00 782.89 Tm (7.  Database Statistics \(Optional Context\)) Tj ET
+0.850 0.880 0.920 RG 1.00 w 40.00 777.89 m 555.28 777.89 l S
+0.930 0.950 0.980 rg 0.800 0.850 0.900 RG 0.80 w 40.00 749.89 515.28 16.00 re B
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 45.00 753.89 Tm (Table) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 199.58 753.89 Tm (Approx. Rows) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 379.93 753.89 Tm (Last Updated) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 733.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 737.89 Tm (users) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 737.89 Tm (~100,000) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 737.89 Tm (2018) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 717.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 721.89 Tm (products) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 721.89 Tm (~33,000) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 721.89 Tm (2018) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 701.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 705.89 Tm (orders) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 705.89 Tm (~100,000) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 705.89 Tm (2018) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 685.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 689.89 Tm (order_items) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 199.58 689.89 Tm (~113,000) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 379.93 689.89 Tm (2018) Tj ET
+BT /F1 9.5 Tf 0.200 0.200 0.200 rg 1 0 0 1 40.00 675.89 Tm (Note: This is historical data from 2017-2018. Do not use for real-time analytics.) Tj ET
+BT /F2 13.5 Tf 0.100 0.200 0.350 rg 1 0 0 1 40.00 642.89 Tm (8.  Common Mistakes to Avoid) Tj ET
+0.850 0.880 0.920 RG 1.00 w 40.00 637.89 m 555.28 637.89 l S
+0.930 0.950 0.980 rg 0.800 0.850 0.900 RG 0.80 w 40.00 609.89 515.28 16.00 re B
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 45.00 613.89 Tm (Mistake) Tj ET
+BT /F2 8.5 Tf 0.100 0.150 0.250 rg 1 0 0 1 251.11 613.89 Tm (Correction) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 593.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 597.89 Tm (Using users.customer_unique_id for ) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 251.11 597.89 Tm (Use users.customer_id for joining t) Tj ET
+0.985 0.990 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 577.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 581.89 Tm (Forgetting to include freight_value) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 251.11 581.89 Tm (Revenue = price + freight_value) Tj ET
+1.000 1.000 1.000 rg 0.880 0.900 0.920 RG 0.50 w 40.00 561.89 515.28 16.00 re B
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 45.00 565.89 Tm (Using order_items without joining o) Tj ET
+BT /F1 8.0 Tf 0.200 0.200 0.200 rg 1 0 0 1 251.11 565.89 Tm (Always join through orders to get c) Tj ET
+BT /F1 9 Tf 0.4 0.4 0.4 rg 1 0 0 1 515.28 25.0 Tm (Page 3) Tj ET
+0.85 0.85 0.85 RG 0.5 w 40.0 35.0 m 555.28 35.0 l S
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 11 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000135 00000 n 
+0000000232 00000 n 
+0000000334 00000 n 
+0000000429 00000 n 
+0000000529 00000 n 
+0000010344 00000 n 
+0000010506 00000 n 
+0000019711 00000 n 
+0000019874 00000 n 
+0000023151 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+23315
+%%EOF

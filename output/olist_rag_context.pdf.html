@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Database RAG Context</title>
+    <style>
+        
+    @page {
+        size: A4;
+        margin: 20mm 15mm 20mm 15mm;
+        @bottom-right {
+            content: counter(page);
+        }
+    }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 13px;
+        line-height: 1.6;
+        color: #24292f;
+        background-color: #ffffff;
+        margin: 0;
+        padding: 0;
+    }
+    h1 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #1f2328;
+        border-bottom: 2px solid #d0d7de;
+        padding-bottom: 8px;
+        margin-top: 0;
+        margin-bottom: 12px;
+    }
+    h2 {
+        font-size: 18px;
+        font-weight: 600;
+        color: #1f2328;
+        border-bottom: 1px solid #eaeef2;
+        padding-bottom: 6px;
+        margin-top: 24px;
+        margin-bottom: 12px;
+        page-break-after: avoid;
+    }
+    h3 {
+        font-size: 15px;
+        font-weight: 600;
+        color: #24292f;
+        margin-top: 18px;
+        margin-bottom: 8px;
+        page-break-after: avoid;
+    }
+    p {
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+    .purpose-box {
+        background-color: #f6f8fa;
+        border-left: 4px solid #0969da;
+        padding: 10px 14px;
+        margin-bottom: 18px;
+        border-radius: 0 6px 6px 0;
+        font-size: 13px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 8px;
+        margin-bottom: 16px;
+        font-size: 12px;
+        page-break-inside: auto;
+    }
+    tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+    th {
+        background-color: #f6f8fa;
+        color: #24292f;
+        font-weight: 600;
+        text-align: left;
+        padding: 8px 10px;
+        border: 1px solid #d0d7de;
+    }
+    td {
+        padding: 7px 10px;
+        border: 1px solid #d0d7de;
+        vertical-align: top;
+    }
+    pre {
+        background-color: #f6f8fa;
+        border: 1px solid #d0d7de;
+        border-radius: 6px;
+        padding: 12px;
+        overflow-x: auto;
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 11.5px;
+        line-height: 1.45;
+        margin-top: 8px;
+        margin-bottom: 14px;
+        page-break-inside: avoid;
+    }
+    code {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 11.5px;
+        background-color: rgba(175, 184, 193, 0.2);
+        padding: 2px 5px;
+        border-radius: 4px;
+    }
+    pre code {
+        background-color: transparent;
+        padding: 0;
+    }
+    .badge-pk {
+        color: #cf222e;
+        font-weight: 600;
+    }
+    .badge-fk {
+        color: #0969da;
+        font-weight: 600;
+    }
+    .keyword {
+        color: #cf222e;
+        font-weight: 600;
+    }
+    .footer {
+        margin-top: 30px;
+        border-top: 1px solid #d0d7de;
+        padding-top: 8px;
+        font-size: 11px;
+        color: #656d76;
+        text-align: center;
+    }
+    
+    </style>
+</head>
+<body>
+    <h1>Olist E-Commerce Database — RAG Context</h1>
+<div class="purpose-box"><strong>Purpose:</strong>  This document provides the complete schema, relationships, and business logic for the Olist e-commerce database. Use this context to generate accurate, secure SQL queries from natural language.</div>
+<hr style="border: none; border-top: 1px solid #d0d7de; margin: 16px 0;">
+<h2>1. Database Schema</h2>
+<h3>users</h3>
+<p>Customer information and location data.</p>
+<table>
+  <tr><th>Column</th><th>Type</th><th>Key</th><th>Description</th></tr>
+  <tr><td><code>customer_id</code></td><td>VARCHAR(50)</td><td>PK</td><td>Unique ID per order (can differ for same person)</td></tr>
+  <tr><td><code>customer_unique_id</code></td><td>VARCHAR(50)</td><td></td><td>Actual person ID (consistent across orders)</td></tr>
+  <tr><td><code>customer_zip_code_prefix</code></td><td>INT</td><td></td><td>Postal code prefix</td></tr>
+  <tr><td><code>customer_city</code></td><td>VARCHAR(100)</td><td></td><td>Customer&#x27;s city</td></tr>
+  <tr><td><code>customer_state</code></td><td>VARCHAR(20)</td><td></td><td>Customer&#x27;s state (e.g., SP, RJ)</td></tr>
+</table>
+<pre><code class="language-sql">CREATE TABLE users (
+    customer_id VARCHAR(50) PRIMARY KEY,
+    customer_unique_id VARCHAR(50),
+    customer_zip_code_prefix INT,
+    customer_city VARCHAR(100),
+    customer_state VARCHAR(20)
+);</code></pre>
+<h3>products</h3>
+<p>Product catalog with dimensions and categories.</p>
+<table>
+  <tr><th>Column</th><th>Type</th><th>Key</th><th>Description</th></tr>
+  <tr><td><code>product_id</code></td><td>VARCHAR(50)</td><td>PK</td><td>Unique product identifier</td></tr>
+  <tr><td><code>product_category_name</code></td><td>VARCHAR(100)</td><td></td><td>Product category (in Portuguese)</td></tr>
+  <tr><td><code>product_name_lenght</code></td><td>INT</td><td></td><td>Name length (characters) - Note: Preserved typo</td></tr>
+  <tr><td><code>product_description_lenght</code></td><td>INT</td><td></td><td>Description length (characters)</td></tr>
+</table>
+<h2>2. 🔗 Table Relationships</h2>
+<pre><code class="language-text">┌─────────────┐       ┌─────────────┐       ┌─────────────┐
+│    users    │       │   orders    │       │ order_items │
+├─────────────┤       ├─────────────┤       ├─────────────┤
+│ customer_id │◄──────│ customer_id │       │  order_id   │──────┐
+│    (PK)     │  1:N  │    (FK)     │  1:N  │  (PK, FK)   │      │
+└─────────────┘       └─────────────┘       └─────────────┘      │
+                                                   │             │
+                                                   │ 1:N         │
+                                                   ▼             │
+                                            ┌─────────────┐      │
+                                            │  products   │      │
+                                            ├─────────────┤      │
+                                            │ product_id  │◄─────┘
+                                            │    (PK)     │ 1:N
+                                            └─────────────┘</code></pre>
+<table>
+  <tr><th>From Table</th><th>To Table</th><th>Join Condition</th></tr>
+  <tr><td>users</td><td>orders</td><td><code>users.customer_id = orders.customer_id</code></td></tr>
+  <tr><td>orders</td><td>order_items</td><td><code>orders.order_id = order_items.order_id</code></td></tr>
+  <tr><td>products</td><td>order_items</td><td><code>products.product_id = order_items.product_id</code></td></tr>
+</table>
+<h2>3. 📐 Business Term Definitions</h2>
+<table>
+  <tr><th>Term</th><th>Definition</th><th>SQL Formula</th></tr>
+  <tr><td><strong>Revenue</strong></td><td>Total sales including shipping</td><td><code>SUM(oi.price + oi.freight_value)</code></td></tr>
+  <tr><td><strong>Net Revenue</strong></td><td>Sales excluding shipping</td><td><code>SUM(oi.price)</code></td></tr>
+  <tr><td><strong>Shipping Cost</strong></td><td>Total freight charges</td><td><code>SUM(oi.freight_value)</code></td></tr>
+  <tr><td><strong>Best Customer</strong></td><td>Highest total spending</td><td><code>SUM(price + freight_value) GROUP BY customer_id ORDER BY ... DESC LIMIT 1</code></td></tr>
+</table>
+<h2>4. 💡 Example Queries (Few-Shot Learning)</h2>
+<p><strong>Q: &quot;How many customers did we gain last week?&quot;</strong></p>
+<pre><code class="language-sql">SELECT COUNT(DISTINCT customer_id) as new_customers
+FROM orders
+WHERE order_purchase_timestamp &gt;= DATE_SUB(NOW(), INTERVAL 7 DAY);</code></pre>
+<p><strong>Q: &quot;Who is our best customer by revenue?&quot;</strong></p>
+<pre><code class="language-sql">SELECT u.customer_id, u.customer_city, u.customer_state,
+       SUM(oi.price + oi.freight_value) as total_spent
+FROM users u
+JOIN orders o ON u.customer_id = o.customer_id
+JOIN order_items oi ON o.order_id = oi.order_id
+GROUP BY u.customer_id, u.customer_city, u.customer_state
+ORDER BY total_spent DESC
+LIMIT 1;</code></pre>
+<h2>5. 🔒 Security &amp; Generation Rules</h2>
+<li>READ-ONLY: Only generate SELECT queries.</li>
+<li>NO DESTRUCTIVE OPS: Never generate DROP, DELETE, UPDATE, INSERT, ALTER.</li>
+<li>LIMIT RESULTS: Always add LIMIT 1000 unless specified.</li>
+<li>DATE SAFETY: Use order_purchase_timestamp for date-based filters.</li>
+<h3>Ambiguity Handling Table</h3>
+<table>
+  <tr><th>Ambiguous Term</th><th>Clarification Question</th><th>Options</th></tr>
+  <tr><td>&quot;Best customer&quot;</td><td>&quot;How should we define &#x27;best&#x27;?&quot;</td><td>Revenue, Orders, Retention</td></tr>
+  <tr><td>&quot;Recent&quot;</td><td>&quot;What time period?&quot;</td><td>7 days, 30 days, 90 days</td></tr>
+  <tr><td>&quot;Popular product&quot;</td><td>&quot;Measure by what?&quot;</td><td>Quantity, Revenue, Order Count</td></tr>
+  <tr><td>&quot;Sales&quot;</td><td>&quot;Include shipping?&quot;</td><td>With freight, Without freight</td></tr>
+</table>
+<h2>6. 🧩 Common Query Patterns</h2>
+<pre><code class="language-sql">-- Last 7 days
+WHERE order_purchase_timestamp &gt;= DATE_SUB(NOW(), INTERVAL 7 DAY)
+
+-- Last 30 days
+WHERE order_purchase_timestamp &gt;= DATE_SUB(NOW(), INTERVAL 30 DAY)</code></pre>
+<h2>7. 📊 Database Statistics (Optional Context)</h2>
+<table>
+  <tr><th>Table</th><th>Approx. Rows</th><th>Last Updated</th></tr>
+  <tr><td>users</td><td>~100,000</td><td>2018</td></tr>
+  <tr><td>products</td><td>~33,000</td><td>2018</td></tr>
+  <tr><td>orders</td><td>~100,000</td><td>2018</td></tr>
+  <tr><td>order_items</td><td>~113,000</td><td>2018</td></tr>
+</table>
+<p>Note: This is historical data from 2017-2018. Do not use for real-time analytics.</p>
+<h2>8. 🚫 Common Mistakes to Avoid</h2>
+<table>
+  <tr><th>Mistake</th><th>Correction</th></tr>
+  <tr><td>Using <code>users.customer_unique_id</code> for joins</td><td>Use <code>users.customer_id</code> for joining to orders</td></tr>
+  <tr><td>Forgetting to include <code>freight_value</code> in revenue</td><td><code>Revenue = price + freight_value</code></td></tr>
+  <tr><td>Using <code>order_items</code> without joining orders</td><td>Always join through orders to get customer info</td></tr>
+</table>
+</body>
+</html>
